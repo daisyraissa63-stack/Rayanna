@@ -1,0 +1,9 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 50px;
+  background: #fafafa;
+  color: #333;
+}
+h1 { color: #e67e22; }
+p  { color: #555; }

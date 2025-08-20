@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rayanna</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#e67e22">
+  <link rel="apple-touch-icon" href="icon.png">
+</head>
+<body>
+  <h1>Bienvenue dans Rayanna</h1>
+  <p>Application vide, prête à être personnalisée.</p>
+
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("service-worker.js")
+        .then(()=>console.log("Service Worker installé"))
+        .catch(e=>console.error("Erreur SW:", e));
+    }
+  </script>
+</body>
+</html>
